@@ -1,4 +1,8 @@
-# Contact Book in C
+## Technologies
+- C
+- Data Structures (struct, arrays)
+- Command_line interface
+
 
 This is a simple contact management program written in C.
 
